@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>基础配置｜Clash Verge 代理安装与配置从 0 到 1｜孙睿彤 AI 创业俱乐部</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1f2329;
+      --muted: #646a73;
+      --border: #e5e6eb;
+      --accent: #165dff;
+      --accent-soft: #eef4ff;
+      --brand: #163b4d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+    }
+    .topbar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+    }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .badge {
+      color: var(--brand);
+      background: #edf3f6;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    main {
+      max-width: 820px;
+      margin: 20px auto 48px;
+      padding: 32px 36px 40px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+      position: relative;
+      overflow: hidden;
+    }
+    @media (max-width: 640px) {
+      main {
+        margin: 0;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+        padding: 22px 16px 32px;
+      }
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.35;
+      margin: 0 0 18px;
+      color: #111827;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--accent);
+    }
+    @media (max-width: 640px) {
+      h1 { font-size: 21px; }
+    }
+    h2 {
+      font-size: 20px;
+      line-height: 1.4;
+      margin: 28px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      color: #111827;
+    }
+    h3 {
+      font-size: 17px;
+      line-height: 1.45;
+      margin: 22px 0 8px;
+      padding-left: 10px;
+      border-left: 3.5px solid var(--accent);
+      color: #1d2129;
+    }
+    p {
+      margin: 8px 0 12px;
+      word-break: break-word;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-all;
+    }
+    ul {
+      margin: 8px 0 16px;
+      padding-left: 22px;
+    }
+    li {
+      margin: 6px 0;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 26px 0;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 14px 0 18px;
+      font-size: 15px;
+      color: #1d2129;
+    }
+    .shot-wrap {
+      margin: 12px 0 22px;
+      text-align: center;
+    }
+    .shot-wrap img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      display: block;
+      margin: 0 auto;
+    }
+    .poster-wrap {
+      margin: 20px 0 8px;
+      text-align: center;
+    }
+    .poster-wrap img {
+      max-width: 100%;
+      width: 560px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 6px 24px rgba(22, 59, 77, 0.14);
+      display: block;
+      margin: 0 auto;
+    }
+    footer {
+      max-width: 820px;
+      margin: 0 auto 36px;
+      padding: 0 16px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="back-link" href="https://my.feishu.cn/wiki/VNoBwtvsaiJmrykTeRRcdELqnGb">← 返回飞书知识库首页</a>
+      <span class="badge">孙睿彤 AI 创业俱乐部 · 付费社群专属</span>
+    </div>
+  </header>
+  <main>
+    <h1>基础配置｜Clash Verge 代理安装与配置从 0 到 1</h1>
+    <div class="callout"><strong>前置提醒：</strong>浏览器推荐使用 Chrome 或 Firefox。本篇教你从 0 配通电脑端 Clash Verge 基础代理环境；<strong>如果你电脑和手机已经有稳定可用的 VPN，可直接跳过本篇。</strong></div>
+<h2>Clash Verge 桌面端安装与配置（8 步搞定）</h2>
+<h3>1. 打开注册页</h3>
+<p>打开注册链接：<a href="https://www.dginv.click/#/register?code=FTCzD6Dm" target="_blank" rel="noopener noreferrer">https://www.dginv.click/#/register?code=FTCzD6Dm</a></p>
+<p>邀请码：<strong>FTCzD6Dm</strong></p>
+<figure class="shot-wrap"><img src="assets/clash/img_01.png" alt="教程步骤截图" loading="lazy" /></figure>
+<h3>2. 注册或登录</h3>
+<p>按页面提示完成账号注册或直接登录。</p>
+<figure class="shot-wrap"><img src="assets/clash/img_02.png" alt="教程步骤截图" loading="lazy" /></figure>
+<h3>3. 进入管理页</h3>
+<p>登录后进入「仪表盘 / 我的订阅」查看当前状态。</p>
+<figure class="shot-wrap"><img src="assets/clash/img_03.png" alt="教程步骤截图" loading="lazy" /></figure>
+<h3>4. 选择订阅</h3>
+<p>点击左侧「购买订阅」，按需选择合适的流量套餐并完成下单。</p>
+<figure class="shot-wrap"><img src="assets/clash/img_04.png" alt="教程步骤截图" loading="lazy" /></figure>
+<h3>5. 复制导入方式</h3>
+<p>回到「我的订阅」，在右侧「快速导入」里任选其一：复制订阅链接 / 扫描二维码 / 一键导入 Clash Verge Rev。</p>
+<figure class="shot-wrap"><img src="assets/clash/img_05.png" alt="教程步骤截图" loading="lazy" /></figure>
+<h3>6. 下载 Clash Verge 桌面端</h3>
+<p>打开官方发布页：<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases" target="_blank" rel="noopener noreferrer">https://github.com/clash-verge-rev/clash-verge-rev/releases</a></p>
+<p>根据自己的电脑系统（macOS / Windows / Linux）下载对应安装包。</p>
+<figure class="shot-wrap"><img src="assets/clash/img_06.png" alt="教程步骤截图" loading="lazy" /></figure>
+<h3>7. 导入到桌面端</h3>
+<p>安装并打开 Clash Verge，用第 5 步拿到的订阅链接完成导入；导入后首页即可看到订阅流量与可用节点。</p>
+<figure class="shot-wrap"><img src="assets/clash/img_07.png" alt="教程步骤截图" loading="lazy" /></figure>
+<h3>8. 打开系统代理</h3>
+<p>在首页「网络设置」中开启「系统代理」（如需让桌面端软件或终端也走代理，建议同时开启「虚拟网卡模式 / TUN」），确认节点可正常连接。</p>
+<figure class="shot-wrap"><img src="assets/clash/img_08.png" alt="教程步骤截图" loading="lazy" /></figure>
+<figure class="shot-wrap"><img src="assets/clash/img_09.png" alt="教程步骤截图" loading="lazy" /></figure>
+<h2>验收清单：你已经完成</h2>
+<ul>
+<li>Clash Verge 桌面端已安装并成功导入订阅</li>
+<li>系统代理（或 TUN 模式）已开启，海外网页可正常访问</li>
+<li>下一步：返回主指南继续操作 👉 <strong><a href="https://my.feishu.cn/wiki/Rh8Uw6nQoi2ebOkhHwycpN4Un0e" target="_blank" rel="noopener noreferrer">03｜海外 AI 工具上手指南：Antigravity + Gemini 国内使用从 0 到 1</a></strong></li>
+</ul>
+<hr />
+<h2>关于本知识库与联系主理人</h2>
+<div class="callout"><strong>版权说明：</strong>本教程由「孙睿彤 AI 创业俱乐部」整理出品，仅供付费社群成员学习交流使用，请勿二次售卖或未经授权外传。</div>
+<p>如果在安装配置过程中卡住，欢迎直接把截图发到付费社群里 @孙睿彤；如需商务合作或加入俱乐部，请扫描下方海报中的<strong>蓝色微信二维码</strong>联系主理人（添加微信备注「俱乐部」）。</p>
+<figure class="poster-wrap"><img src="assets/club-poster.jpg" alt="孙睿彤 AI 创业俱乐部 2026-2027 海报" loading="lazy" /></figure>
+  </main>
+  <footer>
+    孙睿彤 Reason ｜ 孙睿彤 AI 创业俱乐部（付费社群专属 · 禁止未经授权外传）
+  </footer>
+</body>
+</html>
